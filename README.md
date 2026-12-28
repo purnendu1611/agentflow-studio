@@ -11,7 +11,7 @@ Learn AI agents by building them. No code needed, and free to use.
 ## Download
 
 1. Open **[agentflow-studio.zip](agentflow-studio.zip)** and click the download button.
-2. Comment on the video to get the code.
+2. Comment **PCODE** on the video, and the code will be sent to your inbox.
 3. Unzip the file and enter the code when it asks for a password.
 
 ## Start it
